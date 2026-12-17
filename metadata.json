@@ -1,0 +1,6 @@
+{
+  "name": "Ahogado",
+  "description": "Juego educativo interactivo con temática acuática y escolar donde debes adivinar palabras y frases por materia antes de que el tanque de agua se llene.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
